@@ -180,6 +180,27 @@
         max-width:420px;
       }
     }
+ .photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7%;
+  align-items: start;
+  margin-top: 40px;
+}
+
+.photo-pair img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.photo-left {
+  margin-top: 50%;
+}
+
+.photo-note {
+  margin-top: 8px;
+}
   </style>
 </head>
 <body>
@@ -301,6 +322,16 @@
        
      
       </div>
+      <div class="photo-pair">
+  <div class="photo-left">
+    <img src="assets/IMG_6741.jpg" alt="Dance performance photograph" />
+    <p class="photo-note">Photo: Julian Broad</p>
+  </div>
+  <div class="photo-right">
+    <img src="assets/IMG_6734.jpg" alt="Dance performance photograph" />
+    <p class="photo-note">Photo: Julian Broad</p>
+  </div>
+</div>
     </div>
   </section>
   <section id="practice">
