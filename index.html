@@ -201,6 +201,32 @@
 .photo-note {
   margin-top: 8px;
 }
+    .contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: start;
+}
+    .contact-copy {
+  padding-top: 4px;
+}
+
+.contact-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.contact-photo .photo-note {
+  margin-top: 8px;
+}
+
+@media (max-width: 700px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
   </style>
 </head>
 <body>
@@ -487,18 +513,27 @@
   </div>
 </section>
   <section class="contact" id="contact">
-    <div class="wrap">
+  <div class="wrap contact-layout">
+
+    <div class="contact-copy">
       <div class="section-label">Contact</div>
       <h2>Enquiries and<br>collaborations</h2>
       <p>For composition commissions, artistic collaboration, residencies, creative development and other enquiries:</p>
       <p><a href="mailto:dmaliphant@me.com">dmaliphant@me.com</a></p>
+
       <div class="contact-links">
         <a href="https://soundcloud.com/danafouras-music" target="_blank" rel="noopener">SoundCloud · Dana Fouras ↗</a>
         <a href="https://www.instagram.com/danafouras/" target="_blank" rel="noopener">Instagram · @danafouras ↗</a>
-        
       </div>
     </div>
-  </section>
+
+    <div class="contact-photo">
+      <img src="assets/contact.jpg" alt="Dana reaching upwards, her shadow extending across the stage">
+      <p class="photo-note">Photo: Johan Persson</p>
+    </div>
+
+  </div>
+</section>
   <div class="wrap"><footer><span>Dana Fouras · Movement Director / Composer</span><span>© 2026 Dana Fouras · Photo: Julian Broad</span></footer></div>
 </body>
 </html>
